@@ -128,6 +128,9 @@ export default function Home() {
       <p className="hint">
         Paste a YouTube link or raw transcript text below, pick an output
         mode, and generate. Notes are saved on this device automatically.
+        If YouTube blocks the automatic fetch, open the video&apos;s
+        description, tap &ldquo;Show transcript&rdquo;, and paste the text
+        here instead.
       </p>
 
       <textarea
